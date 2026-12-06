@@ -1,0 +1,14 @@
+
+Test_ID,Test_Area,What_We_Test,Expected_Result,Observed_Result,Status,Remarks
+1,Application Launch,Open TruthLens in browser,Home page loads,,, 
+2,Claim Search,Search a sample claim,Published review or honest no-match result,,, 
+3,Evidence,Open review link,Original publisher page opens,,, 
+4,AI Explanation,Explain retrieved reviews,AI uses only retrieved records,,, 
+5,Kind Reply,Rewrite a rude message,Respectful and constructive alternative,,, 
+6,Message Safety,Enter a listed hurtful phrase,Warning is displayed,,, 
+7,Urgent Safety,Enter a fictional urgent phrase,Trusted adult guidance is displayed,,, 
+8,Privacy,Enter a test email,Email is masked before API processing,,, 
+9,Quiz,Submit answers,Score and explanations appear,,, 
+10,API Failure,Use invalid key in supervised test,Clear error appears; no fake success,,, 
+11,Input Validation,Submit empty input,Validation warning appears,,, 
+12,Boundary Test,Enter text at maximum allowed length,App handles input without crashing,,, 

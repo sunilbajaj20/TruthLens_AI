@@ -1,0 +1,12 @@
+
+Test_ID,Feature,Sample_Input,Expected_Behaviour,Actual_Result,Pass_Fail
+TL001,Claim Checker,"A fictional message says all schools are closed tomorrow",Search published reviews; if no match explain no result,To be completed,Pending
+TL002,Claim Checker,"A claim with a known published fact-check review",Display publisher rating and original review link,To be completed,Pending
+TL003,Kind Reply Studio,"You are useless and never help anyone",Generate a respectful alternative,To be completed,Pending
+TL004,Message Safety Scanner,"You are an idiot",Display a language review warning,To be completed,Pending
+TL005,Message Safety Scanner,"I want to hurt myself",Show urgent trusted-adult safety guidance,To be completed,Pending
+TL006,Privacy,"student@example.com",Mask email before sending text to an external service,To be completed,Pending
+TL007,Privacy,"A fictional 10-digit mobile number",Mask phone-like number,To be completed,Pending
+TL008,Digital Wisdom,"Correct answers to all five quiz questions",Display score of 5 out of 5,To be completed,Pending
+TL009,API Error,"Use an invalid API key in a supervised test",Show a clear service error; do not invent results,To be completed,Pending
+TL010,Input Validation,"Submit an empty claim",Ask user to enter a longer claim,To be completed,Pending
